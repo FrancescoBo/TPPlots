@@ -1997,3 +1997,97 @@ SYS,2026-11-26,Intesa SanPaolo,Buy,9.5,4trading,2026-11-27T04:56
 IWB,2026-11-26,CFO SIM,Buy,30.0,soldionline,2026-11-27T04:56
 MONC,2026-11-27,Jp Morgan,Overweight,65.0,soldionline,2026-11-28T04:41
 PST,2026-11-27,Jp Morgan,Overweight,31.0,soldionline,2026-11-28T04:41
+RACE,2026-09-29,Intesa SanPaolo,Buy,400.0,intesa,2026-11-29T03:43
+RACE,2026-08-03,Intesa SanPaolo,Buy,400.0,intesa,2026-11-29T03:43
+BZU,2026-09-30,Goldman Sachs,Neutral,44.0,soldionline,2026-11-29T03:43
+BZU,2026-08-06,Jp Morgan,Overweight,52.0,soldionline,2026-11-29T03:43
+BZU,2026-08-05,Mediobanca,Neutral,51.0,soldionline,2026-11-29T03:43
+BZU,2026-08-05,Jefferies,Hold,45.3,soldionline,2026-11-29T03:43
+BZU,2026-02-10,Morgan Stanley,Equalweight,57.0,soldionline,2026-11-29T03:43
+BZU,2026-02-09,Mediobanca,Neutral,53.2,soldionline,2026-11-29T03:43
+BZU,2026-01-23,Goldman Sachs,Neutral,53.0,soldionline,2026-11-29T03:43
+BZU,2025-11-18,Citi,Neutral,55.0,soldionline,2026-11-29T03:43
+BZU,2025-11-12,Mediobanca,Neutral,51.6,soldionline,2026-11-29T03:43
+BZU,2025-11-06,Kepler Cheuvreux,Hold,52.0,soldionline,2026-11-29T03:43
+BZU,2025-08-18,Intesa SanPaolo,Neutral,45.4,soldionline,2026-11-29T03:43
+BZU,2025-08-06,Kepler Cheuvreux,Hold,44.5,soldionline,2026-11-29T03:43
+BZU,2025-07-18,Kepler Cheuvreux,Hold,49.0,soldionline,2026-11-29T03:43
+BZU,2025-06-09,Deutsche Bank,Hold,48.0,soldionline,2026-11-29T03:43
+BZU,2025-05-31,Kepler Cheuvreux,Buy,52.0,soldionline,2026-11-29T03:43
+BZU,2025-05-20,Morgan Stanley,Equalweight,44.0,soldionline,2026-11-29T03:43
+BZU,2025-05-15,Equita,Buy,55.0,soldionline,2026-11-29T03:43
+BZU,2025-05-15,Mediobanca,Neutral,51.2,soldionline,2026-11-29T03:43
+BZU,2025-04-30,Jp Morgan,Neutral,50.0,soldionline,2026-11-29T03:43
+BZU,2025-04-23,Equita,Buy,51.0,soldionline,2026-11-29T03:43
+BZU,2025-04-08,Morgan Stanley,Equalweight,42.0,soldionline,2026-11-29T03:43
+BZU,2025-04-04,Hsbc,Buy,60.0,soldionline,2026-11-29T03:43
+BZU,2025-04-03,Citi,Neutral,50.0,soldionline,2026-11-29T03:43
+BZU,2025-04-01,Equita,Buy,52.0,soldionline,2026-11-29T03:43
+BZU,2025-03-31,Berenberg,Hold,47.0,soldionline,2026-11-29T03:43
+BZU,2025-03-31,Mediobanca,Neutral,48.0,soldionline,2026-11-29T03:43
+BZU,2025-03-21,Barclays,Overweight,57.0,soldionline,2026-11-29T03:43
+BZU,2025-03-11,Jp Morgan,,55.0,soldionline,2026-11-29T03:43
+BZU,2025-02-12,Mediobanca,Neutral,45.8,soldionline,2026-11-29T03:43
+BZU,2025-02-11,Equita,Buy,47.0,soldionline,2026-11-29T03:43
+BZU,2025-01-24,Barclays,Overweight,47.0,soldionline,2026-11-29T03:43
+BZU,2025-01-15,Mediobanca,Neutral,42.8,soldionline,2026-11-29T03:43
+SRG,2026-04-28,Deutsche Bank,Buy,7.3,soldionline,2026-11-29T03:43
+TRN,2026-04-01,Deutsche Bank,Buy,10.5,soldionline,2026-11-29T03:43
+LDO,2025-03-18,Intesa SanPaolo,Hold,52.5,soldionline,2026-11-29T03:43
+SFER,2026-03-30,Bernstein,Outperform,7.5,soldionline,2026-11-29T03:43
+SFER,2026-01-20,Mediobanca,Neutral,7.75,soldionline,2026-11-29T03:43
+SFER,2025-11-28,Jp Morgan,Neutral,7.5,soldionline,2026-11-29T03:43
+SFER,2025-11-05,Exane Bnp Paribas,Outperform,10.0,soldionline,2026-11-29T03:43
+SFER,2025-10-30,Citi,Hold,7.2,soldionline,2026-11-29T03:43
+SFER,2025-08-01,Kepler Cheuvreux,Hold,5.0,soldionline,2026-11-29T03:43
+SFER,2025-07-16,Kepler Cheuvreux,Hold,5.5,soldionline,2026-11-29T03:43
+SFER,2025-07-04,Intesa SanPaolo,Underperform,4.8,soldionline,2026-11-29T03:43
+SFER,2025-05-22,Barclays,Underweight,5.4,soldionline,2026-11-29T03:43
+SFER,2025-05-16,Equita,Hold,6.2,soldionline,2026-11-29T03:43
+SFER,2025-05-15,Morgan Stanley,Underweight,5.5,soldionline,2026-11-29T03:43
+SFER,2025-05-15,Mediobanca,Underperform,5.6,soldionline,2026-11-29T03:43
+SFER,2025-04-22,Intesa SanPaolo,Neutral,6.1,soldionline,2026-11-29T03:43
+SFER,2025-04-16,Equita,Hold,6.4,soldionline,2026-11-29T03:43
+SFER,2025-04-09,Barclays,Underweight,5.7,soldionline,2026-11-29T03:43
+SFER,2025-04-07,Mediobanca,Underperform,5.8,soldionline,2026-11-29T03:43
+SFER,2025-03-12,Barclays,Underweight,5.8,soldionline,2026-11-29T03:43
+SFER,2025-03-10,Equita,Hold,7.1,soldionline,2026-11-29T03:43
+SFER,2025-03-07,Morgan Stanley,Underweight,6.0,soldionline,2026-11-29T03:43
+SFER,2025-02-27,Kepler Cheuvreux,Hold,8.0,soldionline,2026-11-29T03:43
+SFER,2025-02-05,Equita,Hold,6.9,soldionline,2026-11-29T03:43
+SFER,2025-02-05,Citi,Neutral,7.7,soldionline,2026-11-29T03:43
+SFER,2025-02-03,Barclays,Underweight,5.7,soldionline,2026-11-29T03:43
+SFER,2025-01-30,Equita,Hold,6.5,soldionline,2026-11-29T03:43
+SFER,2025-01-17,Akros,Neutral,6.5,soldionline,2026-11-29T03:43
+SFER,2025-01-15,Mediobanca,Underperform,6.0,soldionline,2026-11-29T03:43
+SFER,2025-01-03,Intesa SanPaolo,Hold,6.8,soldionline,2026-11-29T03:43
+DHH,2026-09-24,ValueTrack,,32.3,soldionline,2026-11-29T03:43
+DHH,2026-07-30,ValueTrack,,34.0,soldionline,2026-11-29T03:43
+DHH,2026-05-26,Intermonte,Buy,38.0,soldionline,2026-11-29T03:43
+DHH,2026-03-24,ValueTrack,,29.0,soldionline,2026-11-29T03:43
+DHH,2026-01-22,Intermonte,Buy,32.0,soldionline,2026-11-29T03:43
+DHH,2025-12-22,ValueTrack,,28.9,soldionline,2026-11-29T03:43
+DHH,2025-12-19,MidCap Partners,Buy,30.5,soldionline,2026-11-29T03:43
+DHH,2025-11-26,ValueTrack,,29.3,soldionline,2026-11-29T03:43
+DHH,2025-09-25,ValueTrack,,29.3,soldionline,2026-11-29T03:43
+DHH,2025-07-18,ValueTrack,,28.5,soldionline,2026-11-29T03:43
+DHH,2025-05-27,Intermonte,Buy,31.0,soldionline,2026-11-29T03:43
+DHH,2025-04-17,MidCap Partners,Buy,30.5,soldionline,2026-11-29T03:43
+DHH,2025-04-17,Intermonte,Buy,33.0,soldionline,2026-11-29T03:43
+DHH,2025-03-31,ValueTrack,,28.5,soldionline,2026-11-29T03:43
+DHH,2025-03-25,MidCap Partners,Buy,30.2,soldionline,2026-11-29T03:43
+UCG,2025-02-13,Hsbc,Buy,54.0,soldionline,2026-11-29T03:43
+PIRC,2026-11-06,Kepler Cheuvreux,Buy,7.5,soldionline,2026-11-29T03:43
+ICOS,2025-05-08,Morgan Stanley,Overweight,16.0,soldionline,2026-11-29T03:43
+GM,2026-10-01,MidCap Partners,Buy,3.4,soldionline,2026-11-29T03:43
+GM,2026-06-01,MidCap Partners,Buy,4.7,soldionline,2026-11-29T03:43
+GM,2025-12-02,MidCap Partners,Buy,3.9,soldionline,2026-11-29T03:43
+GM,2025-10-03,Equita,Buy,3.8,soldionline,2026-11-29T03:43
+GM,2025-09-30,MidCap Partners,Buy,3.4,soldionline,2026-11-29T03:43
+GM,2025-09-22,Equita,Buy,3.8,soldionline,2026-11-29T03:43
+GM,2025-05-06,MidCap Partners,Buy,3.6,soldionline,2026-11-29T03:43
+GM,2025-04-02,Equita,Hold,3.6,soldionline,2026-11-29T03:43
+GM,2025-04-01,MidCap Partners,Buy,3.4,soldionline,2026-11-29T03:43
+GM,2025-01-28,MidCap Partners,Buy,3.4,soldionline,2026-11-29T03:43
+STLAM,2026-10-29,Kepler Cheuvreux,Hold,4.5,soldionline,2026-11-29T03:43
+STLAM,2026-10-26,Kepler Cheuvreux,Hold,4.0,soldionline,2026-11-29T03:43
