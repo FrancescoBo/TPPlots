@@ -362,6 +362,9 @@ AVIO,2025-07-11,Akros,Buy,20.0
 AVIO,2025-07-11,Equita,,20.0
 AVIO,2025-06-16,Intesa SanPaolo,Buy,22.0
 AVIO,2025-03-21,Intesa SanPaolo,Hold,19.1
+AZM,2026-12-08,Intermonte,Outperform,50.0
+AZM,2026-12-08,Intesa SanPaolo,Buy,40.0
+AZM,2026-12-08,Akros,Buy,45.0
 AZM,2026-11-06,Akros,Buy,45.0
 AZM,2026-11-06,Barclays,EqualWeight,36.3
 AZM,2026-11-06,Equita,Hold,41.0
@@ -2128,6 +2131,7 @@ ENEL,2025-02-03,Goldman Sachs,Buy,9.05
 ENEL,2025-01-22,Jefferies,Buy,8.6
 ENEL,2025-01-20,Deutsche Bank,Hold,6.8
 ENEL,2025-01-13,Morgan Stanley,Overweight,8.0
+ENI,2026-12-08,BofA,,30.0
 ENI,2026-12-04,Equita,Buy,31.0
 ENI,2026-12-04,Hsbc,,26.0
 ENI,2026-11-24,Intesa SanPaolo,Buy,30.3
@@ -2499,6 +2503,7 @@ FBK,2025-01-15,Equita,Buy,19.5
 FBK,2025-01-15,Mediobanca,Outperform,18.5
 FBK,2025-01-15,Jefferies,Buy,18.84
 FCH,2026-10-12,Akros,Buy,9.5
+FCT,2026-12-08,Deutsche Bank,Buy,17.5
 FCT,2026-12-04,Intesa SanPaolo,Buy,17.5
 FCT,2026-11-19,Intesa SanPaolo,Buy,17.5
 FCT,2026-11-18,Jefferies,Buy,19.0
@@ -3518,6 +3523,7 @@ LDB,2025-07-02,Integrae Sim,Buy,5.0
 LDB,2025-05-05,KT&Partners,Add,5.1
 LDB,2025-04-07,Integrae Sim,Buy,5.0
 LDB,2025-01-27,Integrae Sim,Buy,5.0
+LDO,2026-12-08,Deutsche Bank,Buy,71.0
 LDO,2026-12-04,Equita,Buy,65.0
 LDO,2026-11-25,Equita,Buy,65.0
 LDO,2026-11-13,Morgan Stanley,Overweight,77.0
@@ -5007,6 +5013,7 @@ PST,2025-01-29,Intermonte,Neutral,15.7
 PST,2025-01-29,Barclays,Equalweight,12.7
 PST,2025-01-27,Deutsche Bank,Buy,16.2
 PST,2025-01-08,Morgan Stanley,Overweight,15.2
+RACE,2026-12-08,BofA,,412.0
 RACE,2026-11-25,Ubs,Buy,465.0
 RACE,2026-11-18,BofA,Buy,410.0
 RACE,2026-11-12,Deutsche Bank,Buy,465.0
@@ -5629,6 +5636,7 @@ SOM,2026-09-17,Alantra,Buy,28.5
 SOM,2026-09-10,Tp Icap,Buy,25.0
 SOM,2026-06-16,Intermonte,Outperform,24.5
 SOM,2026-04-24,Intermonte,Buy,24.5
+SPM,2026-12-08,Berenberg,Buy,5.9
 SPM,2026-12-02,Intermonte,Outperform,6.1
 SPM,2026-11-30,Morgan Stanley,Overweight,5.3
 SPM,2026-11-25,Intermonte,Buy,5.0
@@ -5859,6 +5867,8 @@ SRG,2025-01-24,Kepler Cheuvreux,Buy,5.3
 SRG,2025-01-23,Deutsche Bank,Buy,5.7
 SRG,2025-01-23,Mediobanca,Neutral,5.4
 SRG,2025-01-17,Citi,Neutral,4.2
+STLAM,2026-12-08,Akros,Neutral,4.5
+STLAM,2026-12-08,Intermonte,Neutral,5.0
 STLAM,2026-12-07,Equita,Hold,5.7
 STLAM,2026-12-04,Morgan Stanley,Underweight,3.1
 STLAM,2026-12-03,Ubs,Sell,2.8
