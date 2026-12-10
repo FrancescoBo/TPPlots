@@ -1,5 +1,5 @@
 {
- "eseguito_il": "2026-12-09T07:37",
+ "eseguito_il": "2026-12-10T11:13",
  "fonti": {
   "ubs": {
    "modalita": "attiva",
@@ -30,18 +30,18 @@
   },
   "4trading": {
    "modalita": "attiva",
-   "lette": 32,
-   "nuove": 10,
-   "doppioni": 22,
+   "lette": 47,
+   "nuove": 15,
+   "doppioni": 32,
    "quarantena": 0,
    "conflitti": 0,
    "errore": ""
   },
   "soldionline": {
    "modalita": "attiva",
-   "lette": 94,
-   "nuove": 0,
-   "doppioni": 94,
+   "lette": 104,
+   "nuove": 2,
+   "doppioni": 102,
    "quarantena": 0,
    "conflitti": 0,
    "errore": ""
@@ -56,7 +56,7 @@
    "errore": ""
   }
  },
- "nuove_totali": 10,
+ "nuove_totali": 17,
  "emittenti_nuovi": [],
- "non_riconosciuti": 7
+ "non_riconosciuti": 8
 }
