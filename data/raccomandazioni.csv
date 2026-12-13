@@ -3556,6 +3556,7 @@ LDO,2026-10-01,Akros,Neutral,55.0
 LDO,2026-09-29,Bernstein,Outperform,60.0
 LDO,2026-09-10,Exane,Outperform,67.0
 LDO,2026-09-10,Bnp Paribas Exane,Outperform,67.0
+LDO,2026-08-14,Deutsche Bank,Buy,72.0
 LDO,2026-08-11,Akros,Neutral,63.0
 LDO,2026-08-11,Barclays,,73.0
 LDO,2026-08-11,RBC,Outperorm,70.0
@@ -5352,8 +5353,13 @@ RWAY,2026-07-02,Intesa SanPaolo,Buy,6.9
 RWAY,2026-07-01,Equita,Buy,6.6
 RWAY,2026-05-28,Intesa SanPaolo,Buy,7.6
 RWAY,2026-05-11,Kepler Cheuvreux,,6.7
+RWAY,2026-03-24,Mediobanca,Neutral,7.5
 RWAY,2026-03-24,Akros,Buy,7.1
+RWAY,2026-01-20,Mediobanca,Neutral,7.6
+RWAY,2025-11-14,Mediobanca,Outperform,7.6
 RWAY,2025-09-30,Akros,Accumulate,7.3
+RWAY,2025-05-13,Akros,Accumulate,7.3
+RWAY,2025-03-12,Morgan Stanley,Equalweight,6.8
 RWY,2025-08-01,ValueTrack,in revisione,
 SAB,2026-11-11,Equita,Buy,16.0
 SAB,2026-10-27,Equita,Buy,16.0
@@ -7027,6 +7033,9 @@ VNE,2025-12-10,EnVent,Outperform,3.7
 VNE,2025-10-28,EnVent,Outperform,3.7
 VNE,2025-04-08,EnVent,Outperform,3.7
 VNT,2026-12-10,Integrae Sim,Buy,1.5
+VNT,2026-10-27,Integrae Sim,Buy,1.5
+VNT,2026-05-20,Integrae Sim,Buy,2.2
+VNT,2025-10-22,Integrae Sim,Buy,2.5
 VNT,2025-06-30,Integrae Sim,Buy,2.5
 WBD,2026-11-13,Oddo BHF,Neutral,2.7
 WBD,2026-11-13,Intermonte,Outperform,4.5
@@ -7139,6 +7148,8 @@ YACHT,2026-10-28,Akros,Neutral,3.0
 YACHT,2026-10-28,Equita,Hold,3.0
 YACHT,2026-10-28,Mediobanca,Neutral,3.0
 YACHT,2026-08-05,Ubs,Neutral,3.15
+YACHT,2026-08-04,Berenberg,Buy,4.4
+YACHT,2026-08-03,Mediobanca,Neutral,3.2
 YACHT,2026-08-03,Akros,Neutral,3.3
 YACHT,2026-08-03,Equita,Hold,3.4
 YACHT,2026-07-20,Kepler Cheuvreux,Hold,4.1
@@ -7156,6 +7167,8 @@ YACHT,2026-02-25,Ubs,Buy,4.35
 YACHT,2026-02-06,Akros,Neutral,3.5
 YACHT,2026-02-03,Equita,Buy,3.9
 YACHT,2026-01-23,Equita,Buy,3.6
+YACHT,2026-01-20,Mediobanca,Outperform,4.1
+YACHT,2026-01-19,Kepler Cheuvreux,Buy,4.1
 YACHT,2025-10-24,Equita,Buy,3.6
 YACHT,2025-10-24,Kepler Cheuvreux,Buy,4.1
 YACHT,2025-10-24,Mediobanca,Outperform,3.8
@@ -7165,7 +7178,13 @@ YACHT,2025-09-25,Akros,Buy,3.5
 YACHT,2025-09-22,Mediobanca,Outperform,
 YACHT,2025-09-10,Equita,Buy,3.6
 YACHT,2025-08-01,Kepler Cheuvreux,Buy,3.8
+YACHT,2025-07-18,Jp Morgan,Overweight,4.75
+YACHT,2025-07-15,Kepler Cheuvreux,Buy,3.8
 YACHT,2025-07-15,Equita,Buy,3.6
+YACHT,2025-05-19,Kepler Cheuvreux,Buy,3.8
+YACHT,2025-04-29,Kepler Cheuvreux,Buy,3.8
+YACHT,2025-03-04,Equita,Buy,3.6
+YACHT,2025-03-03,Mediobanca,Outperform,3.9
 YKY,2026-11-19,ValueTrack,,4.4
 YKY,2026-10-07,ValueTrack,,3.0
 YKY,2026-03-03,ValueTrack,,2.5
