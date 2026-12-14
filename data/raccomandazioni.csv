@@ -1171,6 +1171,7 @@ BST,2025-11-26,Intesa SanPaolo,Buy,2.0
 BST,2025-08-27,Intesa SanPaolo,Neutral,1.94
 BST,2025-08-04,Intermonte,Neutral,
 BST,2025-07-14,Akros,Buy,1.9
+BZU,2026-12-14,Deutsche Bank,Hold,50.0
 BZU,2026-12-09,Barclays,Underweight,40.0
 BZU,2026-12-02,Morgan Stanley,Over Weight,55.0
 BZU,2026-11-24,Jp Morgan,Neutral,52.0
@@ -1756,6 +1757,7 @@ DIA,2025-03-17,Mediobanca,Outperform,132.0
 DIA,2025-02-11,Deutsche Bank,Buy,121.0
 DIA,2025-01-08,Hsbc,Hold,110.0
 DIA,2025-01-06,Morgan Stanley,Equalweight,102.0
+DIB,2026-12-14,MidCap Partners,Buy,17.5
 DIB,2026-09-25,Tp Icap,Buy,17.5
 DIB,2026-09-21,Akros,Buy,15.0
 DIB,2026-04-28,Tp Icap,Buy,17.0
@@ -2030,6 +2032,7 @@ ENAV,2025-04-03,Mediobanca,Neutral,4.3
 ENAV,2025-03-03,Mediobanca,Neutral,3.8
 ENAV,2025-02-26,Ubs,Buy,4.5
 ENAV,2025-01-31,Equita,Hold,3.7
+ENEL,2026-12-14,Jefferies,Buy,11.4
 ENEL,2026-12-10,Jp Morgan,Overweight,10.8
 ENEL,2026-12-09,BofA,Buy,11.5
 ENEL,2026-12-04,Barclays,,11.5
@@ -4552,6 +4555,7 @@ PIA,2025-03-06,Equita,Hold,2.2
 PIA,2025-03-05,Mediobanca,Neutral,2.5
 PIA,2025-02-21,Intesa SanPaolo,Buy,2.6
 PIA,2025-01-16,Mediobanca,Neutral,2.8
+PIRC,2026-12-14,Jefferies,Buy,8.0
 PIRC,2026-11-24,Kepler Cheuvreux,Buy,7.4
 PIRC,2026-11-09,Citi,,7.2
 PIRC,2026-11-06,Kepler Cheuvreux,Buy,7.5
@@ -5042,6 +5046,7 @@ PST,2025-01-29,Intermonte,Neutral,15.7
 PST,2025-01-29,Barclays,Equalweight,12.7
 PST,2025-01-27,Deutsche Bank,Buy,16.2
 PST,2025-01-08,Morgan Stanley,Overweight,15.2
+RACE,2026-12-14,Barclays,Equalweight,
 RACE,2026-12-08,BofA,,412.0
 RACE,2026-11-25,Ubs,Buy,465.0
 RACE,2026-11-18,BofA,Buy,410.0
@@ -5903,6 +5908,8 @@ SRG,2025-01-24,Kepler Cheuvreux,Buy,5.3
 SRG,2025-01-23,Deutsche Bank,Buy,5.7
 SRG,2025-01-23,Mediobanca,Neutral,5.4
 SRG,2025-01-17,Citi,Neutral,4.2
+STLAM,2026-12-14,RBC,Underperform,2.0
+STLAM,2026-12-14,Barclays,Underweight,2.6
 STLAM,2026-12-11,Intesa SanPaolo,Neutral,4.8
 STLAM,2026-12-09,Deutsche Bank,Hold,4.0
 STLAM,2026-12-08,Akros,Neutral,4.5
@@ -6789,6 +6796,7 @@ TXT,2026-04-16,Akros,Buy,40.0
 TXT,2026-03-03,Intermonte,Outperform,47.4
 TXT,2025-10-21,Kepler Cheuvreux,Buy,40.0
 UBA,2025-12-09,EnVent,Outperform,5.0
+UCG,2026-12-14,Ubs,Buy,100.0
 UCG,2026-11-23,Morgan Stanley,,108.0
 UCG,2026-11-20,Deutsche Bank,Buy,101.0
 UCG,2026-11-11,Jp Morgan,,100.0
