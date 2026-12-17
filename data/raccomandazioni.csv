@@ -3191,6 +3191,7 @@ INW,2025-11-11,Jp Morgan,Neutral,11.8
 INW,2025-07-04,Deutsche Bank,Buy,10.42
 INW,2025-07-01,Jefferies,Hold,11.1
 INW,2025-06-26,Berenberg,Buy,12.3
+IOT,2026-12-16,Goldman Sachs,Buy,6.5
 IOT,2026-11-18,Equita,Buy,5.5
 IOT,2026-11-10,ValueTrack,,5.1
 IOT,2026-11-10,IntesaSanpaolo,Buy,5.6
@@ -4078,6 +4079,7 @@ MOL,2025-05-19,Intesa SanPaolo,Buy,57.0
 MOL,2025-04-10,Intesa SanPaolo,Buy,52.6
 MOL,2025-03-25,Equita,Buy,55.0
 MOL,2025-01-27,Equita,Buy,50.0
+MONC,2026-12-16,Akros,Buy,45.0
 MONC,2026-12-16,Morgan Stanley,Underweight,35.0
 MONC,2026-12-16,Oddo BHF,Outperform,47.0
 MONC,2026-12-14,Barclays,Overweight,56.0
@@ -5411,6 +5413,8 @@ SES,2025-07-18,Equita,Hold,80.0
 SES,2025-07-18,Intesa SanPaolo,Buy,129.1
 SES,2025-07-18,Mediobanca,Neutral,95.0
 SES,2025-07-16,Mediobanca,Outperform,
+SFER,2026-12-16,Citi,Neutral,5.8
+SFER,2026-12-16,Akros,Neutral,6.0
 SFER,2026-12-15,Barclays,Underweight,5.6
 SFER,2026-11-27,Jp Morgan,Neutral,6.5
 SFER,2026-11-25,Ubs,Neutral,7.1
