@@ -1,5 +1,5 @@
 {
- "eseguito_il": "2026-12-17T03:09",
+ "eseguito_il": "2026-12-18T02:04",
  "fonti": {
   "ubs": {
    "modalita": "attiva",
@@ -12,8 +12,8 @@
   },
   "equita": {
    "modalita": "attiva",
-   "lette": 0,
-   "nuove": 0,
+   "lette": 1,
+   "nuove": 1,
    "doppioni": 0,
    "quarantena": 0,
    "conflitti": 0,
@@ -39,9 +39,9 @@
   },
   "soldionline": {
    "modalita": "attiva",
-   "lette": 88,
-   "nuove": 4,
-   "doppioni": 84,
+   "lette": 91,
+   "nuove": 8,
+   "doppioni": 83,
    "quarantena": 0,
    "conflitti": 0,
    "errore": ""
@@ -56,7 +56,7 @@
    "errore": ""
   }
  },
- "nuove_totali": 4,
+ "nuove_totali": 9,
  "emittenti_nuovi": [],
- "non_riconosciuti": 7
+ "non_riconosciuti": 8
 }
