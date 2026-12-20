@@ -1,49 +1,49 @@
 {
- "eseguito_il": "2026-12-19T01:58",
+ "eseguito_il": "2026-12-20T01:48",
  "fonti": {
   "ubs": {
    "modalita": "attiva",
-   "lette": 24,
+   "lette": 163,
    "nuove": 0,
-   "doppioni": 24,
+   "doppioni": 163,
    "quarantena": 0,
    "conflitti": 0,
    "errore": ""
   },
   "equita": {
    "modalita": "attiva",
-   "lette": 1,
+   "lette": 261,
    "nuove": 0,
-   "doppioni": 1,
+   "doppioni": 255,
    "quarantena": 0,
-   "conflitti": 0,
+   "conflitti": 6,
    "errore": ""
   },
   "intesa": {
    "modalita": "attiva",
-   "lette": 4,
+   "lette": 400,
    "nuove": 0,
-   "doppioni": 4,
-   "quarantena": 0,
-   "conflitti": 0,
+   "doppioni": 396,
+   "quarantena": 2,
+   "conflitti": 2,
    "errore": ""
   },
   "4trading": {
    "modalita": "attiva",
-   "lette": 24,
-   "nuove": 15,
-   "doppioni": 9,
+   "lette": 456,
+   "nuove": 0,
+   "doppioni": 456,
    "quarantena": 0,
    "conflitti": 0,
    "errore": ""
   },
   "soldionline": {
    "modalita": "attiva",
-   "lette": 118,
-   "nuove": 5,
-   "doppioni": 113,
-   "quarantena": 0,
-   "conflitti": 0,
+   "lette": 3893,
+   "nuove": 32,
+   "doppioni": 3822,
+   "quarantena": 12,
+   "conflitti": 27,
    "errore": ""
   },
   "teleborsa": {
@@ -56,7 +56,7 @@
    "errore": ""
   }
  },
- "nuove_totali": 20,
+ "nuove_totali": 32,
  "emittenti_nuovi": [],
- "non_riconosciuti": 8
+ "non_riconosciuti": 21
 }
