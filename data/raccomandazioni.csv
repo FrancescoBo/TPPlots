@@ -2536,6 +2536,10 @@ FBK,2025-01-15,Equita,Buy,19.5
 FBK,2025-01-15,Mediobanca,Outperform,18.5
 FBK,2025-01-15,Jefferies,Buy,18.84
 FCH,2026-10-12,Akros,Buy,9.5
+FCT,2026-12-21,Intesa SanPaolo,Buy,17.5
+FCT,2026-12-21,Equita,Buy,16.2
+FCT,2026-12-21,Akros,Buy,17.0
+FCT,2026-12-21,Mediobanca,Outperform,
 FCT,2026-12-08,Deutsche Bank,Buy,17.5
 FCT,2026-12-04,Intesa SanPaolo,Buy,17.5
 FCT,2026-11-19,Intesa SanPaolo,Buy,17.5
@@ -2907,6 +2911,7 @@ GM,2025-05-06,MidCap Partners,Buy,3.6
 GM,2025-04-02,Equita,Hold,3.6
 GM,2025-04-01,MidCap Partners,Buy,3.4
 GM,2025-01-28,MidCap Partners,Buy,3.4
+GMS,2026-12-21,ValueTrack,,2.6
 GMS,2026-11-12,ValueTrack,,2.6
 GMS,2026-10-29,ValueTrack,,2.4
 GMS,2026-06-26,ValueTrack,,2.4
@@ -3215,6 +3220,7 @@ INW,2025-11-11,Jp Morgan,Neutral,11.8
 INW,2025-07-04,Deutsche Bank,Buy,10.42
 INW,2025-07-01,Jefferies,Hold,11.1
 INW,2025-06-26,Berenberg,Buy,12.3
+IOT,2026-12-21,Intesa SanPaolo,Buy,5.9
 IOT,2026-12-18,ValueTrack,,5.6
 IOT,2026-12-18,Mediobanca,Outperform,6.2
 IOT,2026-12-17,Intermonte,Neutral,5.1
@@ -3841,6 +3847,8 @@ LUVE,2025-03-17,Intermonte,Outperform,36.4
 LUVE,2025-03-17,Mediobanca,Outperform,34.5
 LUVE,2025-03-17,Intesa SanPaolo,Buy,33.5
 LUVE,2025-01-27,Mediobanca,Outperform,34.0
+MAIRE,2026-12-21,Intesa SanPaolo,Buy,17.5
+MAIRE,2026-12-21,Akros,Buy,17.0
 MAIRE,2026-11-17,Equita,BUY,19.0
 MAIRE,2026-11-17,Intesa SanPaolo,Buy,17.5
 MAIRE,2026-11-17,Bernstein,Outperform,16.9
@@ -5974,6 +5982,7 @@ SRG,2025-01-24,Kepler Cheuvreux,Buy,5.3
 SRG,2025-01-23,Deutsche Bank,Buy,5.7
 SRG,2025-01-23,Mediobanca,Neutral,5.4
 SRG,2025-01-17,Citi,Neutral,4.2
+STLAM,2026-12-21,Akros,Neutral,3.5
 STLAM,2026-12-18,Jp Morgan,Underweight,2.0
 STLAM,2026-12-18,Kepler Cheuvreux,,2.8
 STLAM,2026-12-17,Hsbc,Reduce,2.7
@@ -6723,6 +6732,7 @@ TNXT,2025-07-21,Equita,Hold,10.0
 TNXT,2025-07-21,Intesa SanPaolo,Buy,17.5
 TNXT,2025-07-21,Mediobanca,Neutral,
 TNXT,2025-07-18,Akros,Buy,13.0
+TPRO,2026-12-21,Equita,Buy,44.0
 TPRO,2026-12-15,Ubs,Buy,27.0
 TPRO,2026-11-30,Deutsche Bank,Buy,32.0
 TPRO,2026-11-16,Ubs,Buy,38.0
@@ -7121,6 +7131,7 @@ VNT,2026-10-27,Integrae Sim,Buy,1.5
 VNT,2026-05-20,Integrae Sim,Buy,2.2
 VNT,2025-10-22,Integrae Sim,Buy,2.5
 VNT,2025-06-30,Integrae Sim,Buy,2.5
+WBD,2026-12-21,Akros,Accumute,2.8
 WBD,2026-11-13,Oddo BHF,Neutral,2.7
 WBD,2026-11-13,Intermonte,Outperform,4.5
 WBD,2026-10-28,Equita,Buy,3.5
