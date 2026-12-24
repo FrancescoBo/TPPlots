@@ -106,6 +106,7 @@ ALA,2025-07-11,Equita,Hold,37.5
 ALMS,2026-10-07,IntesaSanpaolo,Buy,6.0
 ALMS,2026-10-07,Intesa Sanpaolo,Buy,6.0
 ALMS,2026-08-10,Intesa SanPaolo,Buy,6.0
+AMP,2026-12-23,Morgan Stanley,Equal weight,13.1
 AMP,2026-12-07,Morgan Stanley,,13.0
 AMP,2026-12-07,Akros,Buy,14.0
 AMP,2026-11-30,Morgan Stanley,Equalweight,12.1
@@ -363,6 +364,7 @@ AVIO,2025-07-11,Akros,Buy,20.0
 AVIO,2025-07-11,Equita,,20.0
 AVIO,2025-06-16,Intesa SanPaolo,Buy,22.0
 AVIO,2025-03-21,Intesa SanPaolo,Hold,19.1
+AZM,2026-12-23,Equita,Hold,41.0
 AZM,2026-12-08,Intermonte,Outperform,50.0
 AZM,2026-12-08,Intesa SanPaolo,Buy,40.0
 AZM,2026-12-08,Akros,Buy,45.0
@@ -444,6 +446,7 @@ AZM,2025-07-09,Deutsche Bank,Buy,35.0
 AZM,2025-07-09,Intesa SanPaolo,Buy,27.5
 AZM,2025-07-09,Mediobanca,Outperform,
 AZM,2025-07-01,Akros,Buy,31.0
+BAMI,2026-12-22,Santander,Neutral,14.5
 BAMI,2026-11-20,Jefferies,Hold,15.8
 BAMI,2026-11-16,Mediobanca,Outperform,17.5
 BAMI,2026-11-13,Ubs,Neutral,14.1
@@ -549,6 +552,7 @@ BAMI,2025-01-24,Jefferies,,7.6
 BAMI,2025-01-20,Barclays,Overweight,8.8
 BAMI,2025-01-15,Mediobanca,Outperform,8.5
 BAMI,2025-01-07,Jp Morgan,Neutral,8.3
+BC,2026-12-23,Jefferies,Hold,75.0
 BC,2026-12-17,Morgan Stanley,,95.0
 BC,2026-12-17,Deutsche Bank,Buy,98.0
 BC,2026-12-07,Deutsche Bank,,101.0
@@ -1016,6 +1020,7 @@ BMPS,2025-08-11,Intesa SanPaolo,Buy,8.199999999999998
 BMPS,2025-08-07,Equita,Hold,8.199999999999998
 BMPS,2025-07-16,Barclays,,11.1
 BMPS,2025-07-04,Equita,Hold,7.6
+BPE,2026-12-22,Santander,Outperform,15.7
 BPE,2026-12-01,Deutsche Bank,Hold,14.0
 BPE,2026-11-20,Jefferies,Buy,16.5
 BPE,2026-11-05,Jefferies,Buy,16.0
@@ -2381,6 +2386,7 @@ EQUI,2025-11-21,Intesa SanPaolo,Neutral,5.8
 EQUI,2025-09-16,Intesa SanPaolo,Neutral,5.2
 EQUI,2025-05-27,Intesa SanPaolo,Neutral,5.0
 EQUI,2025-04-02,Intesa SanPaolo,Hold,4.7
+ERG,2026-12-23,Equita,Hold,25.6
 ERG,2026-12-09,Intesa SanPaolo,Neutral,23.4
 ERG,2026-12-09,Akros,Neutral,21.5
 ERG,2026-09-01,Intermonte,Neutral,24.5
@@ -3039,6 +3045,7 @@ IEG,2025-09-05,Equita,Buy,10.0
 IEG,2025-08-08,Intermonte,Outperform,10.5
 IEG,2025-08-08,MidCap Partners,Buy,11.0
 IEG,2025-08-05,MidCap Partners,Buy,9.0
+IF,2026-12-23,Intesa SanPaolo,Neutral,11.0
 IF,2026-12-11,Equita,Hold,11.5
 IF,2026-11-12,Equita,Hold,11.5
 IF,2026-11-12,IntesaSanpaolo,Neutral,13.7
@@ -3931,6 +3938,7 @@ MAIRE,2025-06-03,Intesa SanPaolo,Buy,12.6
 MAIRE,2025-05-23,Jefferies,Buy,12.0
 MAPS,2026-10-05,Intermonte,Buy,3.5
 MAPS,2026-06-19,MidCap Partners,Buy,5.4
+MARE,2026-12-23,KT&Partners,Add,10.5
 MARE,2026-11-19,KT&Partners,Add,9.0
 MARE,2026-11-17,Alantra,Buy,8.6
 MARE,2026-10-02,KT&Partners,Add,9.0
@@ -5753,6 +5761,7 @@ SOM,2026-09-17,Alantra,Buy,28.5
 SOM,2026-09-10,Tp Icap,Buy,25.0
 SOM,2026-06-16,Intermonte,Outperform,24.5
 SOM,2026-04-24,Intermonte,Buy,24.5
+SPM,2026-12-23,Equita,Hold,4.3
 SPM,2026-12-09,BofA,Byu,6.7
 SPM,2026-12-08,Berenberg,Buy,5.9
 SPM,2026-12-02,Intermonte,Outperform,6.1
@@ -5985,6 +5994,7 @@ SRG,2025-01-24,Kepler Cheuvreux,Buy,5.3
 SRG,2025-01-23,Deutsche Bank,Buy,5.7
 SRG,2025-01-23,Mediobanca,Neutral,5.4
 SRG,2025-01-17,Citi,Neutral,4.2
+STLAM,2026-12-23,AlphaValue,Sell,1.96
 STLAM,2026-12-22,Equita,Hold,4.1
 STLAM,2026-12-21,Akros,Neutral,3.5
 STLAM,2026-12-18,Jp Morgan,Underweight,2.0
@@ -6737,6 +6747,7 @@ TNXT,2025-07-21,Equita,Hold,10.0
 TNXT,2025-07-21,Intesa SanPaolo,Buy,17.5
 TNXT,2025-07-21,Mediobanca,Neutral,
 TNXT,2025-07-18,Akros,Buy,13.0
+TPRO,2026-12-23,Intermonte,Outperform,24.8
 TPRO,2026-12-21,Equita,Buy,44.0
 TPRO,2026-12-15,Ubs,Buy,27.0
 TPRO,2026-11-30,Deutsche Bank,Buy,32.0
