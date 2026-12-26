@@ -1,11 +1,11 @@
 {
- "eseguito_il": "2026-12-25T02:58",
+ "eseguito_il": "2026-12-26T02:53",
  "fonti": {
   "ubs": {
    "modalita": "attiva",
-   "lette": 23,
+   "lette": 22,
    "nuove": 0,
-   "doppioni": 23,
+   "doppioni": 22,
    "quarantena": 0,
    "conflitti": 0,
    "errore": ""
@@ -21,9 +21,9 @@
   },
   "intesa": {
    "modalita": "attiva",
-   "lette": 0,
+   "lette": 5,
    "nuove": 0,
-   "doppioni": 0,
+   "doppioni": 5,
    "quarantena": 0,
    "conflitti": 0,
    "errore": ""
