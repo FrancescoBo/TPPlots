@@ -1,5 +1,5 @@
 {
- "eseguito_il": "2027-01-01T03:43",
+ "eseguito_il": "2027-01-02T03:17",
  "fonti": {
   "ubs": {
    "modalita": "attiva",
@@ -21,18 +21,18 @@
   },
   "intesa": {
    "modalita": "attiva",
-   "lette": 0,
+   "lette": 2,
    "nuove": 0,
-   "doppioni": 0,
+   "doppioni": 2,
    "quarantena": 0,
    "conflitti": 0,
    "errore": ""
   },
   "4trading": {
    "modalita": "attiva",
-   "lette": 37,
+   "lette": 22,
    "nuove": 0,
-   "doppioni": 37,
+   "doppioni": 22,
    "quarantena": 0,
    "conflitti": 0,
    "errore": ""
